@@ -9,8 +9,6 @@ export const posts = [
         ageGroup: "3-5",
         qualificationsRequired: ["ECE", "First Aid"],
         paid: true,
-        extra_help: false,
-        volunteer_practicum: false,
     },
     {
         id: 2,
@@ -22,8 +20,6 @@ export const posts = [
         ageGroup: "0-3",
         qualificationsRequired: ["ECE", "First Aid"],
         paid: true,
-        extra_help: true,
-        volunteer_practicum: false,
     },
     {
         id: 3,
@@ -35,7 +31,5 @@ export const posts = [
         ageGroup: "1-5",
         qualificationsRequired: ["none"],
         paid: false,
-        extra_help: false,
-        volunteer_practicum: true,
     }
 ];
