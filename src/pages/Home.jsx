@@ -14,12 +14,12 @@ export default function Home() {
             <div className="filter-bar">
                 <button onClick={() => setSelectedKind("all")}>All</button>
                 <button onClick={() => setSelectedKind("shift_cover")}>Shift Cover</button>
-                {/* 👉 BLANK 2: add buttons for extra_help and volunteer_practicum */}
+                <button onClick={() => setSelectedKind("extra_help")}>Extra Help</button>
+                <button onClick={() => setSelectedKind("volunteer_practicum")}>Volunteer / Practicum</button>
             </div>
 
             <div className="post-list">
-                {/* 👉 BLANK 3: which array should you .map() over now? */}
-                {posts.map((post) => (
+                {visiblePosts.map((post) => (
                     <PostCard key={post.id} post={post} />
                 ))}
             </div>
