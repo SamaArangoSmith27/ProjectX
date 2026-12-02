@@ -1,3 +1,5 @@
+import "./PostCard.css";
+
 // 👉 1. Make a lookup object that turns each post.kind into a friendly label
 const kindLabels = {
     extra_help: "Extra help needed!",
@@ -7,7 +9,7 @@ const kindLabels = {
 
 export default function PostCard({ post }) {
     return (
-        <div className="post-card">
+        <div className={`post-card ${post.kind}`}>
 
             {/* 👉 3. Show the kind label */}
             <h3>{kindLabels[post.kind]}</h3>

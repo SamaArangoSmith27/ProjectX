@@ -1,0 +1,39 @@
+.post-card {
+    --accent: #6b7280;
+    background: #ffffff;
+    border: 1px solid #e3e5e8;
+    border-left: 6px solid var(--accent);
+    border-radius: 12px;
+    padding: 16px 18px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+    transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.post-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.post-card h3 {
+    margin: 0 0 10px;
+    font-size: 15px;
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+.post-card p {
+    margin: 4px 0;
+    font-size: 15px;
+    color: #444c56;
+}
+
+.post-card p strong {
+    color: #1f2328;
+    font-size: 17px;
+}
+
+/* One colour per kind */
+.shift_cover         { --accent: #d93036; }  /* red: urgent */
+.extra_help          { --accent: #d97706; }  /* orange: busy day */
+.volunteer_practicum { --accent: #1f8a4c; }  /* green: experience */
